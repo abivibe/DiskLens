@@ -1,0 +1,12 @@
+# Closed-source distribution repository — keep source & build artifacts out
+*.cs
+*.csproj
+*.sln
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+publish/
+publish_stage/
+.vs/
